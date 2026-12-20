@@ -4,7 +4,7 @@
   "description": "ContextGate — a context-folding gate plugin for DeepSeek Harness (DSH) / Cordis. Intercepts LLM request streams and folds oversized conversation history into a summary to keep context length under control.",
   "main": "src/index.js",
   "type": "commonjs",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "cordis",
     "plugin",
